@@ -1,0 +1,50 @@
+module martillo
+{
+
+    imports
+	{
+	    Base
+	}
+        item elmartillo
+            {
+                DisplayCategory = Household,
+                MaxRange	=	1.1,
+                WeaponSprite	=	elmartillo,
+                MinAngle	=	0.67,
+                Type	=	Weapon,
+                MinimumSwingTime	=	3,
+                KnockBackOnNoDeath	=	TRUE,
+                SwingAmountBeforeImpact	=	0.02,
+                Categories	=	SmallBlunt,
+                ConditionLowerChanceOneIn	=	30,
+                Weight	=	0.5,
+                SplatNumber	=	1,
+                PushBackMod	=	0.5,
+                SubCategory	=	Swinging,
+                ConditionMax	=	10,
+                MaxHitCount	=	5,
+                DoorDamage	=	5,
+                CanBarricade	=	TRUE,
+                SwingAnim	=	Bat,
+                DisplayName	=	El martillo de Thor,
+                MinRange	=	0.61,
+                SwingTime	=	3,
+                KnockdownMod	=	0,
+                SplatBloodOnNoDeath	=	TRUE,
+                Icon	=	elmartillo,
+                RunAnim	=	Run_Weapon2,
+                IdleAnim	=	Idle_Weapon2,
+                BreakSound  =   SpoonBreak,
+                DoorHitSound = martillazo,
+                HitSound = martillazo,
+                HitFloorSound = martillazo,
+                TreeDamage  =   10,
+                CriticalChance	=	90,
+                CritDmgMultiplier = 20,
+                MinDamage	=	30.0,
+                MaxDamage	=	50.0,
+                BaseSpeed = 1,
+                AttachmentType = Hammer,
+            }
+
+}

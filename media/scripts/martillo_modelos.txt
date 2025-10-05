@@ -1,0 +1,8 @@
+module Base
+{
+	model elmartillo
+	{
+		mesh = weapons/1handed/elmartillo,
+		texture = weapons/1handed/elmartillo,
+	}
+}
