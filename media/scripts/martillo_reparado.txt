@@ -1,8 +1,8 @@
 module Base
 {
-	reparar El Martillo de Thor,
+	fixing Reparar El Martillo de Thor,
 	{
-	   Require : elmartillo,
+	   Require : martillo,
 
        Fixer : Woodglue=2; Woodwork=2,
        Fixer : DuctTape=2,

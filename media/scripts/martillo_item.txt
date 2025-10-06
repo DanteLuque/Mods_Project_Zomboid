@@ -38,13 +38,15 @@ module martillo
                 DoorHitSound = martillazo,
                 HitSound = martillazo,
                 HitFloorSound = martillazo,
-                TreeDamage  =   10,
+                TreeDamage  =   0,
                 CriticalChance	=	90,
                 CritDmgMultiplier = 20,
                 MinDamage	=	30.0,
                 MaxDamage	=	50.0,
                 BaseSpeed = 1,
                 AttachmentType = Hammer,
+                WorldStaticModel = elmartillo,
+                Model = elmartillo,
             }
 
 }

@@ -1,0 +1,8 @@
+module martillo
+{
+    sound martillazo
+    {
+        category = Weapon, loop = false, is3D = true,
+        clip { file = media/sound/martillazo.wav, distanceMax = 30, volume = 0.5, }
+    }
+}
